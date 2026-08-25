@@ -23,7 +23,7 @@ const translations: Record<Lang, Record<string, string>> = {
     'nav.telegram': 'Telegram',
 
     // Hero
-    'hero.badge.version': 'Version 1.4.1 —',
+    'hero.badge.version': 'Version 1.4.0 —',
     'hero.badge.refresh': 'Anti-Censorship Intelligence',
     'hero.title.line1': 'Next-Gen Proxy',
     'hero.title.line2': 'Management Panel',
@@ -392,7 +392,7 @@ const translations: Record<Lang, Record<string, string>> = {
     'nav.documentation': 'التوثيق',
     'nav.telegram': 'تلغرام',
 
-    'hero.badge.version': 'الإصدار 1.4.1 —',
+    'hero.badge.version': 'الإصدار 1.4.0 —',
     'hero.badge.refresh': 'ذكاء مكافحة الرقابة',
     'hero.title.line1': 'لوحة إدارة البروكسي',
     'hero.title.line2': 'من الجيل التالي',
@@ -572,7 +572,7 @@ const translations: Record<Lang, Record<string, string>> = {
     'nav.documentation': 'Belgeler',
     'nav.telegram': 'Telegram',
 
-    'hero.badge.version': 'Sürüm 1.4.1 —',
+    'hero.badge.version': 'Sürüm 1.4.0 —',
     'hero.badge.refresh': 'Sansür Karşıtı Zeka',
     'hero.title.line1': 'Yeni Nesil Proxy',
     'hero.title.line2': 'Yönetim Paneli',
