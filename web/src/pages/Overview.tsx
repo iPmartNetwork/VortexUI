@@ -198,7 +198,7 @@ export function Overview() {
             </div>
 
             {/* Title */}
-            <h1 className="text-xl md:text-2xl font-black text-fg tracking-tight leading-tight whitespace-nowrap">
+            <h1 className="text-xl md:text-2xl font-black text-fg tracking-tight leading-tight">
               {t("overview.commandTower")}
               {panelVersion && (
                 <span className="text-primary"> v{panelVersion}</span>
