@@ -25,7 +25,7 @@ export function AppHeader() {
   const { resolved, toggle: toggleTheme } = useTheme();
   const { t, lang, setLang } = useI18n();
   const navigate = useNavigate();
-  const panelVersion = useVersion().data;
+  const panelVersion = useVersion().data ?? __PANEL_VERSION__;
   const [searchFocused, setSearchFocused] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
 
