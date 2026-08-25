@@ -5,6 +5,11 @@ import type { CoreType, CreateUserInput, EnrollmentBundle, ListUsersResponse, No
 
 // --- panel version ---
 
+// PANEL_VERSION is the web bundle's own build version (injected by Vite at
+// build time from ../VERSION). It doubles as the fallback whenever
+// GET /api/version is unreachable or errors.
+export const PANEL_VERSION = __PANEL_VERSION__;
+
 // useVersion fetches the actually running panel build version from the backend
 // (GET /api/version). The value only changes when the binary changes, so it is
 // cached for the whole session. initialData is the build-time bundle version
