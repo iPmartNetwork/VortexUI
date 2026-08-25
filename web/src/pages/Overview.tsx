@@ -28,6 +28,8 @@ import { AnimatedCounter } from "@/components/AnimatedCounter";
 import { cn, formatBytes, formatSpeed } from "@/lib/utils";
 import { SystemGauges } from "@/components/SystemGauges";
 
+const PANEL_VERSION = __PANEL_VERSION__;
+
 function fmtUptime(sec: number): string {
   const d = Math.floor(sec / 86400);
   const h = Math.floor((sec % 86400) / 3600);
@@ -105,7 +107,7 @@ export function Overview() {
   const { data, isLoading: overviewLoading } = useOverview();
   const sys = useSystem();
   const nodesQ = useNodes();
-  const panelVersion = useVersion().data;
+  const panelVersion = useVersion().data ?? PANEL_VERSION;
   const { t } = useI18n();
   const [trafficRange, setTrafficRange] = useState<TrafficRange>("24h");
   const trafficSeries = useTrafficSeries(trafficRange);

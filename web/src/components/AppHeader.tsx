@@ -20,12 +20,14 @@ import type { Lang } from "@/i18n/dict";
 import { TelemetryTicker } from "@/components/TelemetryTicker";
 import { useVersion } from "@/api/hooks";
 
+const PANEL_VERSION = __PANEL_VERSION__;
+
 export function AppHeader() {
   const { session, sudo } = useAuth();
   const { resolved, toggle: toggleTheme } = useTheme();
   const { t, lang, setLang } = useI18n();
   const navigate = useNavigate();
-  const panelVersion = useVersion().data;
+  const panelVersion = useVersion().data ?? PANEL_VERSION;
   const [searchFocused, setSearchFocused] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
 
