@@ -7,7 +7,10 @@ import type { CoreType, CreateUserInput, EnrollmentBundle, ListUsersResponse, No
 
 // useVersion fetches the actually running panel build version from the backend
 // (GET /api/version). The value only changes when the binary changes, so it is
-// cached for the whole session.
+// cached for the whole session. initialData is the build-time bundle version
+// and flows through `select`, so consumers always get a string from the very
+// first render — even when the request fails (e.g. a reseller without
+// system:read gets 403) or while it is still in flight.
 export function useVersion() {
   return useQuery({
     queryKey: ["version"],
@@ -17,6 +20,8 @@ export function useVersion() {
     refetchOnWindowFocus: false,
     refetchOnMount: false,
     refetchOnReconnect: false,
+    retry: false,
+    initialData: { version: __PANEL_VERSION__ },
     select: (d) => d.version,
   });
 }
